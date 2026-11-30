@@ -6,7 +6,7 @@
   <title>Privacy Policy - RunningAir</title>
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #333; }
-    h1 { font-size: 1.8em; margin-top: 1.2em; }
+    h1 { font-size: 1.9em; margin-top: 1.2em; }
     h2 { font-size: 1.3em; margin-top: 1.5em; color: #555; }
     a { color: #007AFF; }
     ul { padding-left: 1.4em; }
@@ -42,7 +42,7 @@
 <div id="en" class="lang-block" lang="en">
 
 <h1>Privacy Policy</h1>
-<p class="effective">Effective date: November 1, 2026 &nbsp;|&nbsp; Version 1.8</p>
+<p class="effective">Effective date: November 1, 2026 &nbsp;|&nbsp; Version 1.9</p>
 
 <p>This Privacy Policy applies to the RunningAir app for iOS ("the Application"), operated by BIN XIAO ("the Service Provider"). RunningAir is a <strong>fully offline</strong> GPS running tracker — it <strong>never</strong> transmits your data to any server, cloud service, or third party.</p>
 
@@ -50,6 +50,7 @@
 <p>RunningAir collects <strong>only</strong> the following data, which remains entirely on your device:</p>
 <ul>
   <li><strong>GPS location data</strong> — latitude, longitude, altitude, and speed, recorded at approximately 1-second intervals <em>only</em> while you are actively recording a run. Precise Location must stay on: with it off iOS reports roughly 5 km accuracy, which the app rejects, so no route is recorded.</li>
+  <li><strong>Barometric altitude</strong> — relative altitude read from the device barometer while you are recording, fused with the GPS altitude so the altitude curve and the ascent figure do not accumulate GPS jitter. It stays on this device. Declining Motion &amp; Fitness access only means elevation is computed from GPS alone.</li>
   <li><strong>Run metadata</strong> — start time, end time, total distance, moving time, and pace, computed from the GPS data.</li>
   <li><strong>Training context</strong> — rolling load, frequency, and fatigue indicators (e.g., 7/28-day distance, consecutive run days) derived on-device from your own runs to improve the advice shown for each run.</li>
   <li><strong>Optional run rating</strong> — if you choose to rate how a run felt ("How You Felt"), that single subjective choice is stored locally on your device. It is entirely optional and is never required to use the app.</li>
@@ -93,6 +94,8 @@
 
 <h2>Location Permission</h2>
 <p>RunningAir requests <strong>"When In Use"</strong> location permission to record your GPS track during an active run session. Background location is enabled so recording continues if you switch apps mid-run. A blue system indicator (iOS) will appear in the status bar or Dynamic Island whenever location is actively used in the background. Location tracking occurs <strong>only</strong> during active recording sessions and stops immediately when you end a run.</p>
+<h2>Motion &amp; Fitness Permission</h2>
+<p>RunningAir reads the barometer (Motion &amp; Fitness) only while you are recording a run, to keep the altitude curve and the ascent figure steady. The readings are stored with the run on your device and are never transmitted. If you decline, elevation is computed from GPS alone and recording works exactly as before.</p>
 
 <h2>Children's Privacy</h2>
 <p>RunningAir is not directed at children under 16 years of age. The Service Provider does not knowingly collect personal information from children.</p>
@@ -132,7 +135,7 @@
 <div id="zh" class="lang-block" lang="zh-Hans" style="display:none">
 
 <h1>隐私政策</h1>
-<p class="effective">生效日期：2026 年 11 月 1 日 &nbsp;|&nbsp; 版本 1.8</p>
+<p class="effective">生效日期：2026 年 11 月 1 日 &nbsp;|&nbsp; 版本 1.9</p>
 
 <p>本隐私政策适用于由 BIN XIAO（"服务提供方"）运营的 iOS 版 RunningAir 应用（"本应用"）。RunningAir 是一个<strong>完全离线</strong>的 GPS 跑步记录工具——它<strong>绝不会</strong>将你的数据发送到任何服务器、云服务或第三方。</p>
 
@@ -140,6 +143,7 @@
 <p>RunningAir <strong>仅</strong>收集以下数据，且所有这些数据都保留在你的设备上：</p>
 <ul>
   <li><strong>GPS 位置数据</strong>——纬度、经度、海拔和速度，<em>仅</em>在你主动记录跑步时以约 1 秒的间隔记录。必须开启「精确位置」：关闭时 iOS 只能提供约 5 公里的精度，应用会拒收这些数据，因而无法记录轨迹。</li>
+  <li><strong>气压高度</strong>——记录期间从设备气压计读取的相对高度，与 GPS 海拔融合，使海拔曲线与爬升不再累加 GPS 抖动。数据只留在这台设备上。拒绝「运动与健身」权限时，海拔仅用 GPS 计算。</li>
   <li><strong>跑步元数据</strong>——由 GPS 数据计算得出的开始时间、结束时间、总距离、移动时间和配速。</li>
   <li><strong>训练背景信息</strong>——由你自己的跑步记录在设备端推导出的阶段性负荷、频率和疲劳指标（例如 7/28 天跑量、连续跑步天数），用于改进每次跑步所显示的建议。</li>
   <li><strong>可选的跑步体感评分</strong>——如果你选择评价一次跑步的感受（"你的感受"），这一条主观选择只保存在你的设备本地。它完全可选，使用应用时绝不强制。</li>
@@ -183,6 +187,8 @@
 
 <h2>位置权限</h2>
 <p>RunningAir 会请求<strong>"使用期间"</strong>位置权限，以便在跑步会话期间记录你的 GPS 轨迹。已启用后台位置跟踪，以便你在跑步过程中切换应用时记录仍可继续。每当后台正在使用位置时，iOS 系统蓝色指示会出现在状态栏或灵动岛上。位置跟踪<strong>仅</strong>发生在主动记录期间，并在你结束跑步后立即停止。</p>
+<h2>运动与健身权限</h2>
+<p>RunningAir 只在你记录跑步期间读取气压计（「运动与健身」），用于让海拔曲线与爬升更平稳。读数随本次跑保存在你的设备上，不会外传。如果你拒绝授权，海拔仅用 GPS 计算，记录功能与之前完全一致。</p>
 
 <h2>儿童隐私</h2>
 <p>RunningAir 不面向 16 岁以下的儿童。服务提供方不会在知情的情况下收集儿童的个人信息。</p>
@@ -222,7 +228,7 @@
 <div id="ja" class="lang-block" lang="ja" style="display:none">
 
 <h1>プライバシーポリシー</h1>
-<p class="effective">発効日：2026年11月1日 &nbsp;|&nbsp; バージョン 1.8</p>
+<p class="effective">発効日：2026年11月1日 &nbsp;|&nbsp; バージョン 1.9</p>
 
 <p>本プライバシーポリシーは、BIN XIAO（「サービス提供者」）が運営するiOS用のRunningAirアプリ（「本アプリ」）に適用されます。RunningAirは<strong>完全オフライン</strong>のGPSランニング記録アプリです。あなたのデータがサーバー、クラウドサービス、第三者に送信されることは<strong>一切</strong>ありません。</p>
 
@@ -230,6 +236,7 @@
 <p>RunningAirが収集するのは<strong>以下のデータのみ</strong>で、すべてお使いのデバイス上にのみ残ります。</p>
 <ul>
   <li><strong>GPS位置データ</strong>——ランニングを記録している間に限り、約1秒間隔で緯度・経度・標高・速度を記録します。「正確な位置情報」をオンにしてください。オフの場合、iOS は約5kmの精度しか返さず、アプリはそれを受け付けないためルートが記録されません。</li>
+  <li><strong>気圧高度</strong>——記録中に端末の気圧計から読み取る相対高度。GPS の標高と融合し、標高グラフと獲得標高が GPS の揺れを積み上げないようにします。データは端末内に保存され、外部に送信されません。「モーションとフィットネス」を許可しない場合、標高は GPS のみで計算されます。</li>
   <li><strong>ランニングメタデータ</strong>——GPSデータから算出される開始時刻・終了時刻・総距離・移動時間・ペース。</li>
   <li><strong>トレーニングコンテキスト</strong>——あなた自身のランニング履歴からデバイス上で導出される負荷・頻度・疲労指標（7/28日間の走行距離、連続ランニング日数など）。ランのたびに表示されるアドバイスの改善に使用します。</li>
   <li><strong>任意のラン評価</strong>——ランの体感を評価する（「体感」）場合、その単一の主観的な選択はデバイスローカルにのみ保存されます。完全に任意であり、アプリの利用に必須ではありません。</li>
@@ -273,6 +280,8 @@
 
 <h2>位置情報の許可</h2>
 <p>RunningAirはランニングセッション中にGPSトラックを記録するため、<strong>「使用中」</strong>の位置情報許可を要求します。ランニング中に別のアプリへ切り替えても記録が続くよう、バックグラウンド位置情報が有効になっています。バックグラウンドで位置情報が使用中の場合、iOSの青色インジケーターがステータスバーまたはDynamic Islandに表示されます。位置情報トラッキングは<strong>記録中のみ</strong>行われ、ランを終了すると直ちに停止します。</p>
+<h2>モーションとフィットネスの許可</h2>
+<p>RunningAir はランニングの記録中にのみ気圧計（モーションとフィットネス）を読み取り、標高グラフと獲得標高を安定させます。読み取った値はそのランとともに端末内へ保存され、送信されることはありません。許可しない場合、標高は GPS のみで計算され、記録機能はこれまでどおり動作します。</p>
 
 <h2>子どものプライバシー</h2>
 <p>RunningAirは16歳未満の子どもを対象としていません。サービス提供者は子どもの個人情報を故意に収集することはありません。</p>
@@ -312,7 +321,7 @@
 <div id="nl" class="lang-block" lang="nl" style="display:none">
 
 <h1>Privacybeleid</h1>
-<p class="effective">Ingangsdatum: 1 november 2026 &nbsp;|&nbsp; Versie 1.8</p>
+<p class="effective">Ingangsdatum: 1 november 2026 &nbsp;|&nbsp; Versie 1.9</p>
 
 <p>Dit privacybeleid is van toepassing op de RunningAir-app voor iOS ("de Applicatie"), beheerd door BIN XIAO ("de Dienstverlener"). RunningAir is een <strong>volledig offline</strong> GPS-renlogger — uw gegevens worden <strong>nooit</strong> naar een server, cloudservice of derde partij verzonden.</p>
 
@@ -320,6 +329,7 @@
 <p>RunningAir verzamelt <strong>uitsluitend</strong> de volgende gegevens, die volledig op uw apparaat blijven:</p>
 <ul>
   <li><strong>GPS-locatiegegevens</strong> — breedtegraad, lengtegraad, hoogte en snelheid, uitsluitend opgenomen in intervallen van circa 1 seconde terwijl u actief een run opneemt.Nauwkeurige locatie moet aan blijven: staat die uit, dan meldt iOS een nauwkeurigheid van ongeveer 5 km, die de app weigert, waardoor er geen route wordt vastgelegd.</li>
+  <li><strong>Barometrische hoogte</strong> — relatieve hoogte uit de barometer van het toestel, gelezen terwijl je opneemt en samengevoegd met de GPS-hoogte, zodat de hoogtegrafiek en het klimcijfer geen GPS-ruis meer optellen. De gegevens blijven op dit toestel. Weiger je Beweging &amp; fitness, dan wordt de hoogte alleen uit GPS berekend.</li>
   <li><strong>Runmetagegevens</strong> — starttijd, eindtijd, totale afstand, bewegingstijd en tempo, berekend uit de GPS-gegevens.</li>
   <li><strong>Trainingscontext</strong> — voortschrijdende belasting, frequentie en vermoeidheidsindicatoren (bijv. 7/28-daagse afstand, opeenvolgende hardloopdagen) die op het apparaat uit uw eigen runs worden afgeleid om het advies per run te verbeteren.</li>
   <li><strong>Optionele runbeoordeling</strong> — als u kiest om te beoordelen hoe een run voelde ("Hoe voelde de run"), wordt die ene subjectieve keuze lokaal op uw apparaat opgeslagen. Het is volledig optioneel en nooit vereist om de app te gebruiken.</li>
@@ -363,6 +373,8 @@
 
 <h2>Locatietoestemming</h2>
 <p>RunningAir vraagt locatietoestemming voor <strong>"tijdens gebruik"</strong> om uw GPS-track tijdens een actieve runsessie op te nemen. Locatie op de achtergrond is ingeschakeld zodat de opname doorgaat als u midden in een run van app wisselt. Er verschijnt een blauwe systeemindicator (iOS) in de statusbalk of Dynamic Island wanneer locatie actief op de achtergrond wordt gebruikt. Locatietracking vindt <strong>uitsluitend</strong> plaats tijdens actieve opnamesessies en stopt onmiddellijk wanneer u een run beëindigt.</p>
+<h2>Toestemming Beweging &amp; fitness</h2>
+<p>RunningAir leest de barometer (Beweging &amp; fitness) uitsluitend terwijl je een run opneemt, om de hoogtegrafiek en het klimcijfer stabiel te houden. De meetwaarden worden bij de run op je toestel opgeslagen en nooit verzonden. Weiger je, dan wordt de hoogte alleen uit GPS berekend en werkt opnemen precies zoals voorheen.</p>
 
 <h2>Privacy van kinderen</h2>
 <p>RunningAir is niet gericht op kinderen jonger dan 16 jaar. De Dienstverlener verzamelt niet bewust persoonlijke informatie van kinderen.</p>
@@ -402,7 +414,7 @@
 <div id="fr" class="lang-block" lang="fr" style="display:none">
 
 <h1>Politique de confidentialité</h1>
-<p class="effective">Date d'entrée en vigueur : 1 novembre 2026 &nbsp;|&nbsp; Version 1.8</p>
+<p class="effective">Date d'entrée en vigueur : 1 novembre 2026 &nbsp;|&nbsp; Version 1.9</p>
 
 <p>La présente politique de confidentialité s'applique à l'application RunningAir pour iOS (« l'Application »), exploitée par BIN XIAO (« le Prestataire »). RunningAir est un tracker GPS de course <strong>entièrement hors ligne</strong> — vos données ne sont <strong>jamais</strong> transmises à un serveur, un service cloud ou un tiers.</p>
 
@@ -410,6 +422,7 @@
 <p>RunningAir collecte <strong>uniquement</strong> les données suivantes, qui restent entièrement sur votre appareil :</p>
 <ul>
   <li><strong>Données de localisation GPS</strong> — latitude, longitude, altitude et vitesse, enregistrées à intervalles d'environ 1 seconde <em>uniquement</em> lorsque vous enregistrez activement une course.La localisation précise doit rester activée : sinon iOS ne fournit qu'une précision d'environ 5 km, que l'app rejette, et aucun parcours n'est enregistré.</li>
+  <li><strong>Altitude barométrique</strong> — altitude relative lue sur le baromètre de l'appareil pendant l'enregistrement, fusionnée avec l'altitude GPS pour que la courbe et le dénivelé positif n'additionnent plus le bruit vertical du GPS. Ces données restent sur cet appareil. Si vous refusez Mouvement et forme, l'altitude est calculée à partir du GPS seul.</li>
   <li><strong>Métadonnées de course</strong> — heure de début, heure de fin, distance totale, temps de mouvement et allure, calculées à partir des données GPS.</li>
   <li><strong>Contexte d'entraînement</strong> — charge, fréquence et indicateurs de fatigue (ex. distance sur 7/28 jours, jours de course consécutifs) dérivés sur l'appareil de vos propres courses pour améliorer le conseil affiché pour chaque course.</li>
   <li><strong>Évaluation de course facultative</strong> — si vous choisissez d'évaluer une course (« Comment vous vous êtes senti »), ce choix subjectif unique est stocké localement sur votre appareil. Il est entièrement facultatif et jamais requis pour utiliser l'application.</li>
@@ -453,6 +466,8 @@
 
 <h2>Autorisation de localisation</h2>
 <p>RunningAir demande l'autorisation de localisation <strong>« lors de l'utilisation »</strong> pour enregistrer votre trace GPS pendant une session active. La localisation en arrière-plan est activée pour que l'enregistrement continue si vous changez d'application en pleine course. Un indicateur bleu du système (iOS) apparaîtra dans la barre de statut ou la Dynamic Island chaque fois que la localisation est utilisée activement en arrière-plan. Le suivi de localisation a lieu <strong>uniquement</strong> pendant les sessions d'enregistrement actives et s'arrête immédiatement lorsque vous terminez une course.</p>
+<h2>Autorisation Mouvement et forme</h2>
+<p>RunningAir lit le baromètre (Mouvement et forme) uniquement pendant l'enregistrement d'une course, pour stabiliser la courbe d'altitude et le dénivelé positif. Les mesures sont stockées avec la course sur votre appareil et ne sont jamais transmises. En cas de refus, l'altitude est calculée à partir du GPS seul et l'enregistrement fonctionne comme avant.</p>
 
 <h2>Confidentialité des enfants</h2>
 <p>RunningAir ne s'adresse pas aux enfants de moins de 16 ans. Le Prestataire ne collecte pas sciemment des informations personnelles d'enfants.</p>
@@ -492,7 +507,7 @@
 <div id="de" class="lang-block" lang="de" style="display:none">
 
 <h1>Datenschutzrichtlinie</h1>
-<p class="effective">Datum des Inkrafttretens: 1. November 2026 &nbsp;|&nbsp; Version 1.8</p>
+<p class="effective">Datum des Inkrafttretens: 1. November 2026 &nbsp;|&nbsp; Version 1.9</p>
 
 <p>Diese Datenschutzrichtlinie gilt für die RunningAir-App für iOS („die App“), betrieben von BIN XIAO („der Dienstanbieter“). RunningAir ist ein <strong>vollständig offline</strong> arbeitender GPS-Lauftracker — Ihre Daten werden <strong>niemals</strong> an einen Server, einen Cloud-Dienst oder Dritte übertragen.</p>
 
@@ -500,6 +515,7 @@
 <p>RunningAir erhebt <strong>ausschließlich</strong> die folgenden Daten, die vollständig auf Ihrem Gerät verbleiben:</p>
 <ul>
   <li><strong>GPS-Standortdaten</strong> — Breitengrad, Längengrad, Höhe und Geschwindigkeit, aufgezeichnet in Intervallen von etwa 1 Sekunde, und zwar <em>nur</em> während eines aktiven Laufs.Die genaue Ortung muss eingeschaltet bleiben: Ist sie aus, meldet iOS nur etwa 5 km Genauigkeit, die die App verwirft, sodass keine Route aufgezeichnet wird.</li>
+  <li><strong>Barometrische Höhe</strong> — relative Höhe aus dem Barometer des Geräts, gelesen während der Aufzeichnung und mit der GPS-Höhe fusioniert, damit Höhenverlauf und Anstieg nicht mehr das GPS-Rauschen aufsummieren. Die Werte bleiben auf diesem Gerät. Wird Bewegung &amp; Fitness abgelehnt, wird die Höhe allein aus GPS berechnet.</li>
   <li><strong>Lauf-Metadaten</strong> — Startzeit, Endzeit, Gesamtdistanz, Bewegungszeit und Tempo, berechnet aus den GPS-Daten.</li>
   <li><strong>Trainingskontext</strong> — fortlaufende Belastung, Häufigkeit und Ermüdungsindikatoren (z. B. 7/28-Tage-Distanz, aufeinanderfolgende Lauftage), lokal aus eigenen Läufen abgeleitet, um die Anzeige für jeden Lauf zu verbessern.</li>
   <li><strong>Optionale Laufbewertung</strong> — wenn Sie einen Lauf bewerten („Wie du dich gefühlt hast“), wird diese einzelne subjektive Wahl lokal auf Ihrem Gerät gespeichert. Sie ist vollständig optional und niemals zur Nutzung der App erforderlich.</li>
@@ -543,6 +559,8 @@
 
 <h2>Standortberechtigung</h2>
 <p>RunningAir fordert die Standortberechtigung <strong>„während der Verwendung“</strong> an, um Ihre GPS-Spur während einer aktiven Laufsitzung aufzuzeichnen. Die Standortfreigabe im Hintergrund ist aktiviert, damit die Aufzeichnung fortgesetzt wird, wenn Sie mitten im Lauf die App wechseln. Ein blauer Systemindikator (iOS) erscheint in der Statusleiste oder auf der Dynamic Island, wenn der Standort aktiv im Hintergrund verwendet wird. Die Standortverfolgung erfolgt <strong>ausschließlich</strong> während aktiver Aufzeichnungssitzungen und stoppt sofort, wenn Sie einen Lauf beenden.</p>
+<h2>Berechtigung Bewegung &amp; Fitness</h2>
+<p>RunningAir liest das Barometer (Bewegung &amp; Fitness) nur während einer laufenden Aufzeichnung, um Höhenverlauf und Anstieg stabil zu halten. Die Messwerte werden mit dem Lauf auf deinem Gerät gespeichert und nie übertragen. Bei Ablehnung wird die Höhe allein aus GPS berechnet, die Aufzeichnung funktioniert wie bisher.</p>
 
 <h2>Privatsphäre von Kindern</h2>
 <p>RunningAir richtet sich nicht an Kinder unter 16 Jahren. Der Dienstanbieter erhebt nicht wissentlich personenbezogene Informationen von Kindern.</p>
@@ -582,7 +600,7 @@
 <div id="it" class="lang-block" lang="it" style="display:none">
 
 <h1>Informativa sulla privacy</h1>
-<p class="effective">Data di entrata in vigore: 1 novembre 2026 &nbsp;|&nbsp; Versione 1.8</p>
+<p class="effective">Data di entrata in vigore: 1 novembre 2026 &nbsp;|&nbsp; Versione 1.9</p>
 
 <p>Questa Informativa sulla privacy si applica all'app RunningAir per iOS ("l'Applicazione"), gestita da BIN XIAO ("il Fornitore del servizio"). RunningAir è un tracker GPS per corsa <strong>completamente offline</strong> — <strong>non</strong> trasmette <strong>mai</strong> i tuoi dati a server, servizi cloud o terze parti.</p>
 
@@ -590,6 +608,7 @@
 <p>RunningAir raccoglie <strong>solo</strong> i seguenti dati, che rimangono interamente sul tuo dispositivo:</p>
 <ul>
   <li><strong>Dati di posizione GPS</strong> — latitudine, longitudine, altitudine e velocità, registrati a intervalli di circa 1 secondo <em>solo</em> mentre stai registrando attivamente una corsa.La posizione precisa deve restare attiva: se è disattivata, iOS riporta una precisione di circa 5 km, che l'app rifiuta, quindi nessun percorso viene registrato.</li>
+  <li><strong>Altitudine barometrica</strong> — altitudine relativa letta dal barometro del dispositivo durante la registrazione, fusa con l'altitudine GPS così il grafico e il dislivello positivo non sommano più il rumore verticale del GPS. I dati restano su questo dispositivo. Se rifiuti Movimento e fitness, l'altitudine viene calcolata solo dal GPS.</li>
   <li><strong>Metadati della corsa</strong> — orario di inizio, di fine, distanza totale, tempo in movimento e passo, calcolati dai dati GPS.</li>
   <li><strong>Contesto di allenamento</strong> — carico progressivo, frequenza e indicatori di fatica (es. distanza su 7/28 giorni, giorni consecutivi di corsa) derivati localmente dalle tue corse per migliorare il consiglio mostrato per ogni corsa.</li>
   <li><strong>Valutazione facoltativa della corsa</strong> — se scegli di valutare come ti sei sentito ("Come ti sei sentito"), questa scelta soggettiva viene memorizzata localmente sul tuo dispositivo. È del tutto facoltativa e mai richiesta per usare l'app.</li>
@@ -633,6 +652,8 @@
 
 <h2>Permesso di localizzazione</h2>
 <p>RunningAir richiede il permesso di localizzazione <strong>"Quando in uso"</strong> per registrare il tuo percorso GPS durante una sessione attiva. La localizzazione in background è abilitata per continuare a registrare se cambi app a metà corsa. Un indicatore blu (iOS) appare nella barra di stato o sulla Dynamic Island ogni volta che la localizzazione viene usata in background. Il tracciamento avviene <strong>solo</strong> durante le sessioni attive e si interrompe immediatamente quando termini una corsa.</p>
+<h2>Permesso Movimento e fitness</h2>
+<p>RunningAir legge il barometro (Movimento e fitness) solo mentre stai registrando una corsa, per mantenere stabili il grafico dell'altitudine e il dislivello positivo. Le letture vengono salvate con la corsa sul tuo dispositivo e non vengono mai trasmesse. Se rifiuti, l'altitudine è calcolata solo dal GPS e la registrazione funziona come prima.</p>
 
 <h2>Privacy dei minori</h2>
 <p>RunningAir non è rivolta a minori di 16 anni. Il Fornitore del servizio non raccoglie consapevolmente informazioni personali da minori.</p>
@@ -672,7 +693,7 @@
 <div id="es" class="lang-block" lang="es" style="display:none">
 
 <h1>Política de privacidad</h1>
-<p class="effective">Fecha de entrada en vigor: 1 de noviembre de 2026 &nbsp;|&nbsp; Versión 1.8</p>
+<p class="effective">Fecha de entrada en vigor: 1 de noviembre de 2026 &nbsp;|&nbsp; Versión 1.9</p>
 
 <p>Esta Política de privacidad se aplica a la aplicación RunningAir para iOS ("la Aplicación"), operada por BIN XIAO ("el Proveedor del Servicio"). RunningAir es un rastreador GPS de carrera <strong>totalmente offline</strong>: <strong>nunca</strong> transmite tus datos a ningún servidor, servicio en la nube o tercero.</p>
 
@@ -680,6 +701,7 @@
 <p>RunningAir recopila <strong>solo</strong> los siguientes datos, que permanecen íntegramente en tu dispositivo:</p>
 <ul>
   <li><strong>Datos de ubicación GPS</strong> — latitud, longitud, altitud y velocidad, registrados a intervalos de aproximadamente 1 segundo <em>solo</em> mientras estás grabando activamente una carrera.La ubicación precisa debe permanecer activada: si se desactiva, iOS informa una precisión de unos 5 km, que la app rechaza, por lo que no se registra ningún recorrido.</li>
+  <li><strong>Altitud barométrica</strong> — altitud relativa leída del barómetro del dispositivo mientras grabas, fusionada con la altitud GPS para que la curva y el desnivel positivo no acumulen el ruido vertical del GPS. Los datos se quedan en este dispositivo. Si rechazas Movimiento y forma física, la altitud se calcula solo con GPS.</li>
   <li><strong>Metadatos de carrera</strong> — hora de inicio, hora de fin, distancia total, tiempo en movimiento y ritmo, calculados a partir de los datos GPS.</li>
   <li><strong>Contexto de entrenamiento</strong> — carga progresiva, frecuencia e indicadores de fatiga (p. ej., distancia de 7/28 días, días consecutivos de carrera) derivados en el dispositivo de tus propias carreras para mejorar el consejo mostrado en cada carrera.</li>
   <li><strong>Valoración opcional de la carrera</strong> — si eliges valorar cómo te sentiste ("Cómo te sentiste"), esa única elección subjetiva se guarda localmente en tu dispositivo. Es totalmente opcional y nunca se requiere para usar la app.</li>
@@ -723,6 +745,8 @@
 
 <h2>Permiso de ubicación</h2>
 <p>RunningAir solicita el permiso de ubicación <strong>"mientras se usa"</strong> para grabar tu ruta GPS durante una sesión activa. La ubicación en segundo plano está habilitada para que la grabación continúe si cambias de app a mitad de carrera. Cuando la ubicación se usa activamente en segundo plano, aparece un indicador azul del sistema (iOS) en la barra de estado o en la Dynamic Island. El seguimiento ocurre <strong>solo</strong> durante sesiones de grabación activas y se detiene inmediatamente cuando terminas una carrera.</p>
+<h2>Permiso de Movimiento y forma física</h2>
+<p>RunningAir lee el barómetro (Movimiento y forma física) solo mientras grabas una carrera, para mantener estables la curva de altitud y el desnivel positivo. Las lecturas se guardan con la carrera en tu dispositivo y nunca se transmiten. Si lo rechazas, la altitud se calcula solo con GPS y la grabación funciona igual que antes.</p>
 
 <h2>Privacidad de los niños</h2>
 <p>RunningAir no está dirigida a menores de 16 años. El Proveedor del Servicio no recopila a sabiendas información personal de menores.</p>
@@ -762,7 +786,7 @@
 <div id="pl" class="lang-block" lang="pl" style="display:none">
 
 <h1>Polityka prywatności</h1>
-<p class="effective">Data wejścia w życie: 1 listopada 2026 &nbsp;|&nbsp; Wersja 1.8</p>
+<p class="effective">Data wejścia w życie: 1 listopada 2026 &nbsp;|&nbsp; Wersja 1.9</p>
 
 <p>Niniejsza Polityka prywatności dotyczy aplikacji RunningAir na iOS ("Aplikacja"), prowadzonej przez BIN XIAO ("Usługodawca"). RunningAir to <strong>w pełni offline</strong> tracker GPS do biegania — <strong>nigdy</strong> nie przesyła Twoich danych do żadnego serwera, usługi w chmurze ani podmiotu trzeciego.</p>
 
@@ -770,6 +794,7 @@
 <p>RunningAir zbiera <strong>wyłącznie</strong> następujące dane, które pozostają w całości na Twoim urządzeniu:</p>
 <ul>
   <li><strong>Dane o lokalizacji GPS</strong> — szerokość, długość geograficzna, wysokość i prędkość, rejestrowane w odstępach około 1 sekundy <em>tylko</em> podczas aktywnego nagrywania biegu.Dokładna lokalizacja musi pozostać włączona: gdy jest wyłączona, iOS podaje dokładność około 5 km, którą aplikacja odrzuca, więc trasa nie jest zapisywana.</li>
+  <li><strong>Wysokość barometryczna</strong> — wysokość względna odczytywana z barometru urządzenia podczas nagrywania, łączona z wysokością GPS, aby wykres i suma przewyższeń nie sumowały szumu GPS. Dane pozostają na tym urządzeniu. Po odmowie dostępu do Ruchu i sprawności wysokość liczona jest wyłącznie z GPS.</li>
   <li><strong>Metadane biegu</strong> — czas rozpoczęcia, zakończenia, całkowity dystans, czas ruchu i tempo, obliczone z danych GPS.</li>
   <li><strong>Kontekst treningowy</strong> — narastające obciążenie, częstotliwość i wskaźniki zmęczenia (np. dystans 7/28 dni, kolejne dni biegania) wyliczane na urządzeniu z Twoich biegów, aby poprawić porady pokazywane dla każdego biegu.</li>
   <li><strong>Opcjonalna ocena biegu</strong> — jeśli zdecydujesz się ocenić, jak czułeś się podczas biegu ("Jak się czułeś"), ten jeden subiektywny wybór jest przechowywany lokalnie na Twoim urządzeniu. Jest całkowicie opcjonalny i nigdy nie jest wymagany do korzystania z aplikacji.</li>
@@ -813,6 +838,8 @@
 
 <h2>Uprawnienie do lokalizacji</h2>
 <p>RunningAir prosi o uprawnienie do lokalizacji <strong>"podczas korzystania"</strong>, aby nagrywać trasę GPS podczas aktywnej sesji. Lokalizacja w tle jest włączona, aby nagrywanie trwało, gdy w trakcie biegu przełączysz się na inną aplikację. Niebieski wskaźnik systemowy (iOS) pojawi się na pasku stanu lub Dynamic Island, gdy lokalizacja jest aktywnie używana w tle. Śledzenie ma miejsce <strong>wyłącznie</strong> podczas aktywnych sesji nagrywania i zatrzymuje się natychmiast po zakończeniu biegu.</p>
+<h2>Uprawnienie Ruch i sprawność</h2>
+<p>RunningAir odczytuje barometr (Ruch i sprawność) tylko podczas nagrywania biegu, aby wykres wysokości i suma przewyższeń były stabilne. Odczyty są zapisywane razem z biegiem na urządzeniu i nigdy nie są przesyłane. Po odmowie wysokość liczona jest wyłącznie z GPS, a nagrywanie działa jak dotąd.</p>
 
 <h2>Prywatność dzieci</h2>
 <p>RunningAir nie jest skierowana do dzieci poniżej 16 roku życia. Usługodawca nie zbiera świadomie danych osobowych od dzieci.</p>
@@ -852,7 +879,7 @@
 <div id="ko" class="lang-block" lang="ko" style="display:none">
 
 <h1>개인정보 처리방침</h1>
-<p class="effective">시행일: 2026년 11월 1일 &nbsp;|&nbsp; 버전 1.8</p>
+<p class="effective">시행일: 2026년 11월 1일 &nbsp;|&nbsp; 버전 1.9</p>
 
 <p>본 개인정보 처리방침은 BIN XIAO("서비스 제공자")가 운영하는 iOS용 RunningAir 앱("애플리케이션")에 적용됩니다. RunningAir는 <strong>완전히 오프라인</strong>으로 작동하는 GPS 러닝 트래커로, 귀하의 데이터를 어떤 서버, 클라우드 서비스 또는 제3자에게도 <strong>절대</strong> 전송하지 않습니다.</p>
 
@@ -860,6 +887,7 @@
 <p>RunningAir는 다음 데이터만 <strong>수집</strong>하며, 모든 데이터는 귀하의 기기에 전적으로 남아 있습니다:</p>
 <ul>
   <li><strong>GPS 위치 데이터</strong> — 러닝을 적극적으로 기록하는 동안에만 약 1초 간격으로 기록되는 위도, 경도, 고도 및 속도입니다. ‘정확한 위치’를 켜 두어야 합니다. 꺼져 있으면 iOS는 약 5km 정확도만 제공하고 앱이 이를 거부하므로 경로가 기록되지 않습니다.</li>
+  <li><strong>기압 고도</strong> — 기록 중 기기의 기압계에서 읽은 상대 고도로, GPS 고도와 결합해 고도 그래프와 상승량이 GPS 흔들림을 누적하지 않도록 합니다. 데이터는 이 기기에만 저장됩니다. '동작 및 피트니스' 접근을 거부하면 고도는 GPS만으로 계산됩니다.</li>
   <li><strong>러닝 메타데이터</strong> — GPS 데이터에서 계산된 시작 시간, 종료 시간, 총 거리, 이동 시간 및 페이스입니다.</li>
   <li><strong>훈련 맥락</strong> — 각 러닝에 표시되는 조언을 개선하기 위해 귀하의 러닝에서 기기 내에서 파생된 누적 부하, 빈도 및 피로 지표(예: 7/28일 거리, 연속 러닝 일수)입니다.</li>
   <li><strong>선택적 러닝 평가</strong> — "어땠는지" 평가를 선택하면 해당 단일 주관적 선택이 기기에 로컬로 저장됩니다. 전적으로 선택 사항이며 앱을 사용하는 데 결코 필요하지 않습니다.</li>
@@ -903,6 +931,8 @@
 
 <h2>위치 권한</h2>
 <p>RunningAir는 활성 러닝 세션 동안 GPS 경로를 기록하기 위해 <strong>"사용 중"</strong> 위치 권한을 요청합니다. 러닝 도중 앱을 전환해도 기록이 계속되도록 백그라운드 위치가 활성화되어 있습니다. 위치가 백그라운드에서 활발히 사용될 때마다 상태 표시줄 또는 다이내믹 아일랜드에 파란색 시스템 표시기(iOS)가 나타납니다. 위치 추적은 <strong>활성 기록 세션 동안에만</strong> 발생하며 러닝을 종료하면 즉시 중지됩니다.</p>
+<h2>동작 및 피트니스 권한</h2>
+<p>RunningAir는 러닝 기록 중에만 기압계('동작 및 피트니스')를 읽어 고도 그래프와 상승량을 안정적으로 유지합니다. 측정값은 러닝과 함께 기기에 저장되며 외부로 전송되지 않습니다. 거부하면 고도는 GPS만으로 계산되고 기록 기능은 이전과 동일하게 동작합니다.</p>
 
 <h2>어린이의 개인정보 보호</h2>
 <p>RunningAir는 16세 미만의 어린이를 대상으로 하지 않습니다. 서비스 제공자는 어린이의 개인 정보를 의도적으로 수집하지 않습니다.</p>
@@ -942,7 +972,7 @@
 <div id="zh-Hant" class="lang-block" lang="zh-Hant" style="display:none">
 
 <h1>隱私權政策</h1>
-<p class="effective">生效日期：2026 年 11 月 1 日 &nbsp;|&nbsp; 版本 1.8</p>
+<p class="effective">生效日期：2026 年 11 月 1 日 &nbsp;|&nbsp; 版本 1.9</p>
 
 <p>本隱私權政策適用於 BIN XIAO（「服務提供者」）所營運的 iOS 版 RunningAir 應用程式（「本應用程式」）。RunningAir 是一款<strong>完全離線</strong>的 GPS 跑步追蹤器——<strong>絕不</strong>將您的資料傳送至任何伺服器、雲端服務或第三方。</p>
 
@@ -950,6 +980,7 @@
 <p>RunningAir 僅收集以下資料，這些資料完全保留在您的裝置上：</p>
 <ul>
   <li><strong>GPS 位置資料</strong> — 緯度、經度、海拔與速度，約 1 秒間隔記錄，且<em>僅</em>在您主動記錄跑步期間。必須開啟「精確位置」：關閉時 iOS 只能提供約 5 公里的精度，應用程式會拒收這些資料，因而無法記錄軌跡。</li>
+  <li><strong>氣壓高度</strong>——記錄期間從裝置氣壓計讀取的相對高度，與 GPS 海拔融合，使海拔曲線與爬升不再累加 GPS 抖動。資料只留在這台裝置上。拒絕「運動與健身」權限時，海拔僅用 GPS 計算。</li>
   <li><strong>跑步中繼資料</strong> — 開始時間、結束時間、總距離、移動時間與配速，由 GPS 資料計算而得。</li>
   <li><strong>訓練情境</strong> — 由您自己的跑步在裝置端推導出的累積負荷、頻率與疲勞指標（例如 7/28 天距離、連續跑步天數），用以改善每次跑步顯示的建議。</li>
   <li><strong>可選的跑步感受評價</strong> — 若您選擇評價跑步感受（「體感」），該單一主觀選擇會儲存在您的裝置上。此功能完全可選，使用應用程式從不要求提供。</li>
@@ -993,6 +1024,8 @@
 
 <h2>位置權限</h2>
 <p>RunningAir 會要求「使用期間」位置權限，以在跑步進行中記錄您的 GPS 軌跡。已啟用背景位置，因此若您在跑步中途切換應用程式，記錄仍會繼續。每當位置在背景被使用時，iOS 會無法在狀態列或動態島顯示藍色系統指示器。位置追蹤僅在主動記錄期間發生，且會在您結束跑步時立即停止。</p>
+<h2>運動與健身權限</h2>
+<p>RunningAir 只在你記錄跑步期間讀取氣壓計（「運動與健身」），用於讓海拔曲線與爬升更平穩。讀數隨本次跑保存在你的裝置上，不會外傳。如果你拒絕授權，海拔僅用 GPS 計算，記錄功能與之前完全一致。</p>
 
 <h2>兒童隱私</h2>
 <p>RunningAir 並非針對 16 歲以下兒童。服務提供者不會有意收集兒童的個人資訊。</p>
@@ -1032,7 +1065,7 @@
 <div id="pt" class="lang-block" lang="pt" style="display:none">
 
 <h1>Política de Privacidade</h1>
-<p class="effective">Data de entrada em vigor: 1 de novembro de 2026 &nbsp;|&nbsp; Versão 1.8</p>
+<p class="effective">Data de entrada em vigor: 1 de novembro de 2026 &nbsp;|&nbsp; Versão 1.9</p>
 
 <p>Esta Política de Privacidade aplica-se à aplicação RunningAir para iOS («a Aplicação»), operada por BIN XIAO («o Fornecedor de Serviços»). A RunningAir é um rastreador de corrida GPS <strong>totalmente offline</strong> — <strong>nunca</strong> transmite os seus dados a qualquer servidor, serviço em nuvem ou terceiros.</p>
 
@@ -1040,6 +1073,7 @@
 <p>A RunningAir recolhe <strong>apenas</strong> os seguintes dados, que permanecem inteiramente no seu dispositivo:</p>
 <ul>
   <li><strong>Dados de localização GPS</strong> — latitude, longitude, altitude e velocidade, registados em intervalos de aproximadamente 1 segundo, <em>apenas</em> enquanto está a registar ativamente uma corrida.A localização precisa tem de ficar ativa: se estiver desativada, o iOS indica uma precisão de cerca de 5 km, que a app rejeita, pelo que nenhum percurso é registado.</li>
+  <li><strong>Altitude barométrica</strong> — altitude relativa lida do barómetro do dispositivo durante a gravação, fundida com a altitude GPS para que a curva e o desnível positivo deixem de somar o ruído vertical do GPS. Os dados ficam neste dispositivo. Se recusar Movimento e fitness, a altitude é calculada apenas por GPS.</li>
   <li><strong>Metadados da corrida</strong> — hora de início, hora de fim, distância total, tempo em movimento e ritmo, calculados a partir dos dados GPS.</li>
   <li><strong>Contexto de treino</strong> — carga contínua, frequência e indicadores de fadiga (por exemplo, distância a 7/28 dias, dias de corrida consecutivos) derivados no dispositivo a partir das suas próprias corridas para melhorar o conselho apresentado em cada corrida.</li>
   <li><strong>Avaliação opcional da corrida</strong> — se escolher avaliar como sentiu a corrida («Como se sentiu»), essa única escolha subjetiva é armazenada localmente no seu dispositivo. É totalmente opcional e nunca é necessária para utilizar a aplicação.</li>
@@ -1083,6 +1117,8 @@
 
 <h2>Permissão de localização</h2>
 <p>A RunningAir solicita a permissão de localização <strong>«Ao usar a aplicação»</strong> para registar o seu percurso GPS durante uma sessão de corrida ativa. A localização em segundo plano está ativada para que o registo continue se mudar de aplicação durante a corrida. Um indicador azul do sistema (iOS) aparecerá na barra de estado ou na Dynamic Island sempre que a localização for utilizada ativamente em segundo plano. O rastreio de localização ocorre <strong>apenas</strong> durante sessões de registo ativas e para imediatamente quando termina uma corrida.</p>
+<h2>Permissão Movimento e fitness</h2>
+<p>O RunningAir lê o barómetro (Movimento e fitness) apenas enquanto grava uma corrida, para manter estáveis a curva de altitude e o desnível positivo. As leituras são guardadas com a corrida no seu dispositivo e nunca são transmitidas. Se recusar, a altitude é calculada apenas por GPS e a gravação funciona como antes.</p>
 
 <h2>Privacidade das crianças</h2>
 <p>A RunningAir não é dirigida a crianças com menos de 16 anos. O Fornecedor de Serviços não recolhe conscientemente informações pessoais de crianças.</p>
@@ -1122,7 +1158,7 @@
 <div id="tr" class="lang-block" lang="tr" style="display:none">
 
 <h1>Gizlilik Politikası</h1>
-<p class="effective">Yürürlük tarihi: 1 Kasım 2026 &nbsp;|&nbsp; Sürüm 1.8</p>
+<p class="effective">Yürürlük tarihi: 1 Kasım 2026 &nbsp;|&nbsp; Sürüm 1.9</p>
 
 <p>Bu Gizlilik Politikası, BIN XIAO («Hizmet Sağlayıcı») tarafından işletilen iOS için RunningAir uygulamasına («Uygulama») uygulanır. RunningAir <strong>tamamen çevrimdışı</strong> bir GPS koşu takip cihazıdır — verilerinizi <strong>asla</strong> herhangi bir sunucuya, bulut hizmetine veya üçüncü tarafa iletmez.</p>
 
@@ -1130,6 +1166,7 @@
 <p>RunningAir yalnızca aşağıdaki verileri toplar ve bunlar tamamen cihazınızda kalır:</p>
 <ul>
   <li><strong>GPS konum verileri</strong> — enlem, boylam, rakım ve hız; yalnızca aktif olarak bir koşu kaydederken yaklaşık 1 saniyelik aralıklarla kaydedilir. Hassas Konum açık kalmalıdır: kapalıysa iOS yaklaşık 5 km doğruluk bildirir, uygulama bunu reddeder ve rota kaydedilmez.</li>
+  <li><strong>Barometrik yükseklik</strong> — kayıt sırasında cihazın barometresinden okunan göreli yükseklik; GPS yüksekliğiyle birleştirilerek yükseklik grafiği ve tırmanış GPS titreşimini toplamaz. Veriler bu cihazda kalır. Hareket ve fitness erişimini reddederseniz yükseklik yalnızca GPS ile hesaplanır.</li>
   <li><strong>Koşu meta verileri</strong> — başlangıç saati, bitiş saati, toplam mesafe, hareket süresi ve tempo; GPS verilerinden hesaplanır.</li>
   <li><strong>Antrenman bağlamı</strong> — her koşuda gösterilen tavsiyeyi iyileştirmek amacıyla kendi koşularınızdan cihaz üzerinde türetilen kayan yük, sıklık ve yorgunluk göstergeleri (ör. 7/28 günlük mesafe, ardışık koşu günleri).</li>
   <li><strong>İsteğe bağlı koşu değerlendirmesi</strong> — bir koşuyu nasıl hissettiğinizi değerlendirmeyi seçerseniz («Nasıl hissettin»), bu tek öznel seçim cihazınızda yerel olarak saklanır. Tamamen isteğe bağlıdır ve uygulamayı kullanmak için asla gerekli değildir.</li>
@@ -1173,6 +1210,8 @@
 
 <h2>Konum İzni</h2>
 <p>RunningAir, aktif bir koşu oturumu sırasında GPS rotanızı kaydetmek için <strong>«Uygulamayı Kullanırken»</strong> konum izni ister. Koşu sırasında uygulama değiştirirseniz kaydın devam etmesi için arka plan konumu etkindir. Konum arka planda aktif olarak kullanıldığında durum çubuğunda veya Dinamik Ada'da mavi bir sistem göstergesi (iOS) görünür. Konum takibi yalnızca aktif kayıt oturumları sırasında gerçekleşir ve bir koşuyu bitirdiğiniz anda durur.</p>
+<h2>Hareket ve Fitness İzni</h2>
+<p>RunningAir barometreyi (Hareket ve Fitness) yalnızca bir koşu kaydedilirken okur; amaç yükseklik grafiğini ve tırmanışı sabit tutmaktır. Okumalar koşuyla birlikte cihazınızda saklanır ve asla iletilmez. Reddederseniz yükseklik yalnızca GPS ile hesaplanır ve kayıt eskisi gibi çalışır.</p>
 
 <h2>Çocukların Gizliliği</h2>
 <p>RunningAir 16 yaşından küçük çocuklara yönelik değildir. Hizmet Sağlayıcı, çocuklardan bilerek kişisel bilgi toplamaz.</p>
